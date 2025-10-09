@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetos</title>
+</head>
+<body>
+    <h1>Objetos</h1>
+    <ul id="Lista"></ul>
+    <script>
+    var obj = { id: 1, nombre: "Coca-Cola", precio: 1.25, imagenURL: "https://www.coca-cola.com/content/dam/onexp/mx/es/brands/coca-cola/coca-cola-original/Product-Information-Section-Coca-Cola-Original.jpg" };
+    var productos = [ 
+        {id: 2, nombre: "Mirasol", precio: 1.75, imagenURL: "https://walmartsv.vtexassets.com/arquivos/ids/789936/72288_03.jpg?v=638931303300400000"},
+        {id: 3, nombre: "Detergente", precio: 2.75, imagenURL: "https://macroclean.com.sv/wp-content/uploads/2022/09/43-768x802.jpg"},
+        {id: 4, nombre: "Lejia", precio: 0.75, imagenURL: "https://macroclean.com.sv/wp-content/uploads/2022/09/60.jpg"},
+        {id: 5, nombre: "Churros", precio: 0.25, imagenURL: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR419Ub7wt_S6jirddhc_L_5oFpSgsW_CJ0gw&shttps://m.media-amazon.com/images/I/71mJJLeKBIL._UF894,1000_QL80_.jpg"}
+     ];
+
+     productos.push(obj);
+
+     productos.forEach ( x => {
+        var salida = `<li>
+                    <b>Id:</b> ${x.id} </br>
+                    <b>nombre:</b> ${x.nombre} </br>
+                    <b>precio:</b> ${x.precio} </br>
+                    <img src= "${x.imagenURL}" height="150" />
+                    </li>`;
+                    document.getElementById('Lista').innerHTML += salida;
+
+     } );
+    </script>
+</body>
+</html>
